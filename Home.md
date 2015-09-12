@@ -1,5 +1,5 @@
 # Framework CSS
 
-Estrutura
-Normalização
-Componentes
+*Estrutura
+*Normalização
+*Componentes
